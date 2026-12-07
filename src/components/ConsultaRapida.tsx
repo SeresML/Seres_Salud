@@ -22,7 +22,7 @@ export default function ConsultaRapida({ servicio }: { servicio: string }) {
       {
         'Contacto / Empresa': campo('nombre'),
         'Teléfono': campo('telefono'),
-        'E-mail': campo('email'),
+        email: campo('email'),
         'Servicio': servicio,
         'Consulta': campo('mensaje'),
       },
